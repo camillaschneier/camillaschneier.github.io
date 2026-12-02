@@ -57,15 +57,13 @@
 
     /* ---- Profile photo: fixed size, never squished ---- */
     .intro .profile-img {
-      width: 230px;
-      height: 230px;
+      height: 280px;
+      width: auto;
       flex: 0 0 auto;          /* don't let flexbox shrink/squish it */
-      border-radius: 50%;
-      object-fit: cover;
     }
     .intro-text { max-width: 520px; }
     @media (max-width: 750px) {
-      .intro .profile-img { width: 190px; height: 190px; }
+      .intro .profile-img { height: 240px; }
     }
 
     /* ---- Paper entries with expandable panels ---- */
