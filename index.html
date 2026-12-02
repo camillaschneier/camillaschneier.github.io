@@ -46,6 +46,8 @@
   <link rel="stylesheet" href="style.css" />
   <style>
     /* ---- Keep intro centered ---- */
+    html, body { width: auto; }
+    body { max-width: 900px; margin-left: auto !important; margin-right: auto !important; box-sizing: border-box; }
     h1 { margin-bottom: 0.2em; }
     .intro { display: flex; justify-content: center; align-items: center; gap: 30px; margin: 10px auto 35px auto; }
     .intro-text { text-align: center; }
@@ -55,12 +57,15 @@
 
     /* ---- Profile photo: fixed size, never squished ---- */
     .intro .profile-img {
-      height: 300px;
-      width: auto;
+      width: 230px;
+      height: 230px;
       flex: 0 0 auto;          /* don't let flexbox shrink/squish it */
+      border-radius: 50%;
+      object-fit: cover;
     }
+    .intro-text { max-width: 520px; }
     @media (max-width: 750px) {
-      .intro .profile-img { height: 250px; }
+      .intro .profile-img { width: 190px; height: 190px; }
     }
 
     /* ---- Paper entries with expandable panels ---- */
