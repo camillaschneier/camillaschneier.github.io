@@ -70,7 +70,13 @@
     .paper { margin-bottom: 1.6em; }
     .paper-title { margin-bottom: 0.3em; }
     .paper-status { margin-top: 0; }
-    .toggle-row { display: flex; flex-wrap: wrap; gap: 1.2em; margin: 0.3em 0 0.3em 1.5em; }
+    /* ---- Center all section content ---- */
+    h2, p, .paper, .panel ul { text-align: center; }
+    .panel ul { list-style: none; padding-left: 0; }
+    .panel[id$="-abstract"] { max-width: 720px; margin-left: auto !important; margin-right: auto !important; }
+    .panel[id$="-abstract"] p { text-align: justify; }
+
+    .toggle-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.2em; margin: 0.3em 0; }
     .toggle-btn {
       font: inherit;
       font-size: 0.8em;
@@ -85,7 +91,7 @@
     .toggle-btn::after { content: " \25BE"; }
     .toggle-btn[aria-expanded="true"]::after { content: " \25B4"; }
     .panel {
-      margin: 0.4em 0 0 1.5em;
+      margin: 0.4em 0 0;
       padding: 0.6em 1em;
       font-size: 0.9em;
     }
